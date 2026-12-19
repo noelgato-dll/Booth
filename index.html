@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171b20">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Booth">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+<title>Booth</title>
+</head>
+<body>
+<main class="shell">
+<header class="brand-header"><div><small>noelgato-dll / v0.1.0 DEV R11</small><h1>BOOTH</h1></div><span class="connection" id="connection" role="status"></span></header>
+<nav class="toolbar" id="toolbar" aria-label="Navigation"></nav>
+<section id="content" aria-label="Booth workspace"></section>
+<footer><span>© 2026 noelgato-dll. All rights reserved.</span><span>Source code is not licensed for reuse, modification, or redistribution.</span></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="boothDialog" aria-labelledby="dialogTitle" aria-describedby="dialogMessage"><form method="dialog"><h2 id="dialogTitle"></h2><p id="dialogMessage" class="muted"></p><div class="actions spaced"><button id="dialogCancel" value="no">Cancel</button><button id="dialogConfirm" class="primary" value="yes">Confirm</button></div></form></dialog>
+<div id="print"></div>
+<script src="./sample-cat.js" defer></script>
+<script src="./core.js" defer></script>
+<script src="./video.js" defer></script>
+<script src="./app.js" defer></script>
+</body>
+</html>
