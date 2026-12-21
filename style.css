@@ -198,3 +198,7 @@ dialog{width:min(360px,calc(100% - 32px));max-width:100%;background:var(--panel)
 .capture-preview-panel>.zoom-meter{margin:10px 0 0}
 
 .activation-panel{max-width:460px;width:100%;margin:20px auto;padding:24px}.activation-panel h2{margin:12px 0 8px}.activation-panel .muted{margin:0 0 20px}.activation-symbol{color:var(--accent);width:56px;height:56px;border:1px solid var(--edge);background:var(--surface);border-radius:12px;display:grid;place-items:center}.activation-panel>button{width:100%;margin-top:8px}.activation-panel .error:empty{display:none}
+
+/* HF01: suppress page zoom while retaining local pointer gestures and scroll. */
+html,body{touch-action:pan-x pan-y}
+@media(pointer:coarse){input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea{font-size:max(16px,1em)}}
