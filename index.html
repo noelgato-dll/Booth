@@ -15,17 +15,20 @@
 </head>
 <body>
 <main class="shell">
-<header class="brand-header"><div><small>noelgato-dll / v0.1.0 DEV R11</small><h1>BOOTH</h1></div><span class="connection" id="connection" role="status"></span></header>
+<header class="brand-header"><div><small>noelgato-dll / v1.0.0 STABLE</small><h1>BOOTH</h1></div><span class="connection" id="connection" role="status"></span></header>
 <nav class="toolbar" id="toolbar" aria-label="Navigation"></nav>
 <section id="content" aria-label="Booth workspace"></section>
 <footer><span>© 2026 noelgato-dll. All rights reserved.</span><span>Source code is not licensed for reuse, modification, or redistribution.</span></footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <dialog id="boothDialog" aria-labelledby="dialogTitle" aria-describedby="dialogMessage"><form method="dialog"><h2 id="dialogTitle"></h2><p id="dialogMessage" class="muted"></p><div class="actions spaced"><button id="dialogCancel" value="no">Cancel</button><button id="dialogConfirm" class="primary" value="yes">Confirm</button></div></form></dialog>
-<div id="print"></div>
+<dialog id="modeDialog" aria-labelledby="modePinTitle"><form method="dialog"><h2 id="modePinTitle"></h2><p id="modePinDescription" class="muted"></p><label class="field">PIN<input id="modePinInput" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label><label class="field" id="modePinAgain">Confirm PIN<input id="modePinConfirmInput" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label><p class="error" id="modePinError" role="alert"></p><div class="actions spaced"><button id="modePinCancel" value="cancel">Cancel</button><button type="submit" id="modePinSubmit" class="primary">Confirm</button></div></form></dialog>
 <script src="./sample-cat.js" defer></script>
 <script src="./core.js" defer></script>
+<script src="./policy.js" defer></script>
 <script src="./video.js" defer></script>
+<script src="./gif.js" defer></script>
+<script src="./activation.js" defer></script>
 <script src="./app.js" defer></script>
 </body>
 </html>
